@@ -1,0 +1,38 @@
+{
+  "login_test_data": [
+    {
+      "email": "test@example.com",
+      "password": "test123",
+      "expected_result": "success"
+    },
+    {
+      "email": "invalid@example.com",
+      "password": "wrongpassword",
+      "expected_result": "fail"
+    },
+    {
+      "email": "admin@test.com",
+      "password": "admin123",
+      "expected_result": "success"
+    }
+  ],
+  "search_test_data": [
+    {
+      "search_term": "dress",
+      "expected_results": true
+    },
+    {
+      "search_term": "shirt",
+      "expected_results": true
+    },
+    {
+      "search_term": "blouse",
+      "expected_results": true
+    },
+    {
+      "search_term": "nonexistentproduct12345",
+      "expected_results": false
+    }
+  ]
+}
+
